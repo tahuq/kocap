@@ -1,0 +1,4 @@
+[project]
+name = "kocap"
+version = "0.1.0"
+description = "Ledger balance checks for monetary amounts (python, single file, no dependencies)"
